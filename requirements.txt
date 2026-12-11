@@ -1,0 +1,6 @@
+
+Flask
+gunicorn
+qrcode[pil]
+Pillow
+python-dotenv
